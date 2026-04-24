@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    document.getElementById('button').addEventListener('click', () => {
+        const input = document.getElementById('input').value;
+        const input2 = document.getElementById('input2').value;
+        fetch('/', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ input, input2 })
+        })
+       
+<body>
+    <input type="text" id="input" placeholder="Type something...">
+    <input type="text" id="input2" placeholder="Type something...">
+    <button id="button">Send</button>
+    <div id="response"></div>
+</body>
+</html>
